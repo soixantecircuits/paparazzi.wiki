@@ -9,4 +9,4 @@ Summary :
 2. [Software list](https://github.com/soixantecircuits/paparazzi/wiki/Software-list)
 3. [Prepare your devices](https://github.com/soixantecircuits/paparazzi/wiki/Step-0---Prepare-your-hardware---1-hour)
 4. [Prepare your server application](https://github.com/soixantecircuits/paparazzi/wiki/Step-1---Prepare-your-server-application---1-hour)
-5.  
+5. Run it 
