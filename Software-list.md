@@ -1,6 +1,6 @@
-We follow the `module pattern` design. This means that you do not get one big application but a series of little applications that will communicate together to obtain a final result.
+We follow the `module pattern` design. This means that you do not get one big application but a series of little applications that will communicate together to obtain a final result. Here, we aim at generating a video making the full round of a user.
 
-You have running application on the raspberry pi, we call them the `client applications` and you have `server applications` that runs on a server. Finally you have tools that serve for setup and sysadmin stuff.
+You have running application on the raspberry pi, we call them the `client applications` and you have `server applications` that runs on a server. Finally you have tools that allows you to setup and do sysadmin stuff.
 
 The big picture is as follow : 
 
