@@ -12,8 +12,8 @@ A server application, named [webrecorder](https://github.com/soixantecircuits/we
  - bash script: clean any temp file to keep things clean
 
 ##Server applications: 
- - Nuwa: Make sure everyone is here and save images as a movie when the client app tells to fetch them.
- - webrecorder: ask the zhaoxiangjs to take a picture and assign a uniq `ID` to identify a shoot session.
+ - [Nuwa](https://github.com/soixantecircuits/nuwa): Make sure everyone is here and save images as a movie when the client app tells to fetch them.
+ - [webrecorder](https://github.com/soixantecircuits/web-recorder): ask the [zhaoxiangjs](https://github.com/soixantecircuits/zhaoxiangjs) to take a picture and assign a uniq `ID` to identify a shoot session.
  - gallery viewer: depending on your need you might need more application to share content with social network or using email. This application could be on an iPad or a touchscreen.
 
 ##Tools and setup applications: 
